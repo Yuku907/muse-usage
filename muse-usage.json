@@ -1,8 +1,8 @@
 {
-  "weeklyUsedPercent": 11,
-  "weeklyLeftPercent": 89,
+  "weeklyUsedPercent": 15,
+  "weeklyLeftPercent": 85,
   "resetAtISO": "2026-12-17T18:05:00+09:00",
-  "updatedAtISO": "2026-12-14T09:14:45+09:00",
+  "updatedAtISO": "2026-12-15T09:14:36+09:00",
   "extraUsedPercent": 8,
   "extraLeftPercent": 92,
   "extraTokensLeftText": "約18億",
